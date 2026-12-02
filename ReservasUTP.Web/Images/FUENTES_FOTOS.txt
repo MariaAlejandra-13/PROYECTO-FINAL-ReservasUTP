@@ -1,0 +1,13 @@
+FOTOS DE DEMOSTRACIÓN HPA
+
+Las fotos remotas se cargan desde Pexels (licencia gratuita) y se guardan automáticamente en Images\Cache al primer uso.
+Biblioteca/estudio: https://www.pexels.com/photo/modern-library-with-bookshelves-and-study-desks-35530601/
+Aula: https://www.pexels.com/photo/tables-and-chairs-inside-a-room-6980997/
+Cubículos: https://www.pexels.com/photo/an-interior-of-a-study-room-4307568/
+Laboratorio de cómputo: https://www.pexels.com/photo/computer-classroom-with-focused-students-35571660/
+Cancha: https://www.pexels.com/photo/interior-of-indoors-basketball-court-in-sports-center-4946389/
+Salón de música: https://www.pexels.com/photo/cozy-music-room-with-piano-and-guitar-32218646/
+Auditorio: https://www.pexels.com/photo/red-seats-in-theater-auditorium-20059731/
+Área de pesas/cardio: foto proporcionada por el equipo (IMG_2645.webp), incluida localmente como Images\pesas.png.
+
+Si no hay internet, el programa usa la imagen local de respaldo y no se detiene.

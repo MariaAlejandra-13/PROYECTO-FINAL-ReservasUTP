@@ -1,0 +1,26 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="ReservasUTP.Web.SiteMaster" %>
+
+<!DOCTYPE html>
+<html lang="es">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reservas UTP</title>
+    <link href="Content/site.css" rel="stylesheet" />
+</head>
+<body>
+    <form id="form1" runat="server" accept-charset="utf-8">
+        <div class="app-shell">
+            <header class="app-header">
+                <div class="section">Reservas UTP · FISC&nbsp;&nbsp;|&nbsp;&nbsp;<asp:Literal ID="litSeccion" runat="server" /></div>
+                <div class="user">
+                    <asp:Literal ID="litNombre" runat="server" /></div>
+            </header>
+            <div class="app-content">
+                <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+            </div>
+        </div>
+    </form>
+</body>
+</html>

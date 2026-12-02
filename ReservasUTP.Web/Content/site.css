@@ -1,0 +1,779 @@
+﻿* {
+    box-sizing: border-box
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background: #f5f6fa;
+    color: #2d2d37;
+    font-family: "Segoe UI",Tahoma,Arial,sans-serif;
+    font-size: 15px;
+    line-height: 1.35
+}
+
+a {
+    color: #5b2c83;
+    text-decoration: none
+}
+
+    a:hover {
+        text-decoration: none
+    }
+
+body {
+    min-width: 980px
+}
+
+.app-shell {
+    width: 100%;
+    min-height: 100vh;
+    background: #f5f6fa
+}
+
+.app-content {
+    width: 100%;
+    margin: 0 auto
+}
+
+.app-header {
+    height: 56px;
+    background: #5b2c83;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    font-weight: 700;
+    font-size: 17px
+}
+
+    .app-header .section {
+        white-space: nowrap
+    }
+
+    .app-header .user {
+        margin-left: auto;
+        font-size: 14px;
+        font-weight: 400;
+        white-space: nowrap
+    }
+
+.content-pad {
+    padding: 16px
+}
+
+.whitebar {
+    background: #fff;
+    min-height: 58px;
+    padding: 10px 18px 6px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap
+}
+
+.summary {
+    height: 42px;
+    padding: 10px 20px 0;
+    color: #64646e;
+    background: #f5f6fa
+}
+
+.alert {
+    display: block;
+    min-height: 42px;
+    padding: 10px 12px;
+    margin: 0;
+    font-weight: 700
+}
+
+.alert-error {
+    background: #ffebee;
+    color: #b71c1c
+}
+
+.alert-ok {
+    background: #e8f5e9;
+    color: #1b5e20
+}
+
+.alert-warn {
+    background: #fff8e1;
+    color: #2d2d37
+}
+
+label, .field-label {
+    display: block;
+    margin: 0 0 4px
+}
+
+.toolbar-field {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap
+}
+
+    .toolbar-field label {
+        margin: 0
+    }
+
+input[type=text], input[type=password], input[type=email], input[type=date], input[type=number], select, textarea {
+    font: 15px "Segoe UI",Tahoma,Arial,sans-serif;
+    color: #2d2d37;
+    background: #fff;
+    border: 1px solid #9da0a6;
+    border-radius: 0;
+    padding: 5px 7px;
+    min-height: 31px
+}
+
+textarea {
+    resize: vertical
+}
+
+.searchbox {
+    width: 230px
+}
+
+.categorybox {
+    width: 190px
+}
+
+.spacebox {
+    width: 395px
+}
+
+.datebox {
+    width: 180px
+}
+
+.viewbox {
+    width: 165px
+}
+
+.btn, input[type=submit], button {
+    display: inline-block;
+    background: #5b2c83;
+    color: white;
+    border: 0;
+    border-radius: 0;
+    padding: 8px 14px;
+    min-height: 34px;
+    font: 700 15px "Segoe UI",Tahoma,Arial,sans-serif;
+    cursor: pointer;
+    text-align: center;
+    vertical-align: middle
+}
+
+    .btn:hover, input[type=submit]:hover, button:hover {
+        filter: brightness(1.05)
+    }
+
+.btn-secondary {
+    background: #fff !important;
+    color: #5b2c83 !important;
+    border: 1px solid #5b2c83 !important;
+    font-weight: 400 !important
+}
+
+.btn-danger {
+    background: #fff !important;
+    color: #b71c1c !important;
+    border: 1px solid #b71c1c !important
+}
+
+.btn-sm {
+    min-height: 30px;
+    padding: 5px 9px;
+    font-size: 13px
+}
+
+.btn-wide {
+    min-width: 330px
+}
+/* Login 420x400 equivalent */
+.login-page {
+    min-height: 100vh;
+    background: #f5f6fa;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+.login-window {
+    width: 420px;
+    height: 400px;
+    background: #f5f6fa;
+    border: 1px solid #aaa;
+    box-shadow: 0 2px 10px rgba(0,0,0,.12)
+}
+
+.login-band {
+    height: 90px;
+    background: #5b2c83;
+    color: #fff;
+    padding: 14px 24px
+}
+
+    .login-band h1 {
+        font-size: 22px;
+        margin: 0 0 8px;
+        font-weight: 700
+    }
+
+    .login-band p {
+        margin: 0;
+        font-size: 15px
+    }
+
+.login-body {
+    padding: 21px 39px
+}
+
+    .login-body label {
+        margin: 0 0 5px
+    }
+
+    .login-body input[type=text], .login-body input[type=password] {
+        width: 340px;
+        height: 31px;
+        margin-bottom: 10px
+    }
+
+.login-error {
+    height: 40px;
+    color: #b71c1c
+}
+
+.login-body .btn {
+    width: 340px;
+    height: 38px
+}
+
+.demo {
+    margin-top: 16px;
+    color: #64646e;
+    font-size: 13px;
+    white-space: nowrap
+}
+/* Catalog exactly like card-based desktop */
+.catalog-wrap {
+    padding: 14px;
+    background: #f5f6fa;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 18px
+}
+
+.spacecard {
+    width: 365px;
+    height: 420px;
+    background: #fff;
+    border: 1px solid #c9c9c9;
+    position: relative;
+    overflow: hidden
+}
+
+    .spacecard .space-photo {
+        width: 363px;
+        height: 170px;
+        display: block;
+        object-fit: contain;
+        background: #ede7f6
+    }
+
+    .spacecard .category {
+        position: absolute;
+        left: 16px;
+        top: 184px;
+        width: 330px;
+        height: 20px;
+        color: #5b2c83;
+        font-size: 13px;
+        font-weight: 700;
+        text-transform: uppercase;
+        overflow: hidden
+    }
+
+    .spacecard h3 {
+        position: absolute;
+        left: 16px;
+        top: 205px;
+        width: 330px;
+        height: 44px;
+        margin: 0;
+        font: 700 20px "Segoe UI Semibold","Segoe UI",sans-serif;
+        color: #2d2d37;
+        overflow: hidden
+    }
+
+    .spacecard .location {
+        position: absolute;
+        left: 16px;
+        top: 251px;
+        width: 330px;
+        height: 22px;
+        color: #64646e;
+        margin: 0;
+        overflow: hidden
+    }
+
+    .spacecard .amenity-text {
+        position: absolute;
+        left: 16px;
+        top: 277px;
+        width: 330px;
+        height: 40px;
+        margin: 0;
+        font-size: 13px;
+        white-space: pre-line;
+        overflow: hidden
+    }
+
+    .spacecard .desc {
+        position: absolute;
+        left: 16px;
+        top: 317px;
+        width: 330px;
+        height: 48px;
+        color: #64646e;
+        margin: 0;
+        overflow: hidden
+    }
+
+    .spacecard .reserve-link {
+        position: absolute;
+        left: 16px;
+        top: 373px;
+        width: 330px;
+        height: 36px;
+        padding: 7px 10px
+    }
+/* Availability exact desktop arrangement */
+.avail-toolbar {
+    height: 66px;
+    background: #fff;
+    padding: 7px 16px;
+    display: flex;
+    align-items: flex-end;
+    gap: 24px
+}
+
+    .avail-toolbar .stack {
+        display: flex;
+        flex-direction: column;
+        gap: 4px
+    }
+
+    .avail-toolbar .btn {
+        height: 42px;
+        padding: 9px 20px
+    }
+
+.detail-strip {
+    height: 250px;
+    background: #f5f6fa;
+    padding: 18px 16px;
+    display: flex;
+    gap: 34px;
+    align-items: flex-start
+}
+
+.detail-photo-box {
+    width: 370px;
+    height: 218px;
+    background: #ede7f6;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.detail-photo {
+    max-width: 100%;
+    max-height: 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain
+}
+
+.detail-copy {
+    padding-top: 8px;
+    min-width: 0;
+    flex: 1
+}
+
+    .detail-copy h2 {
+        margin: 0 0 8px;
+        color: #5b2c83;
+        font-size: 26px
+    }
+
+    .detail-copy .meta1 {
+        margin: 0 0 4px;
+        font-weight: 700;
+        font-size: 17px
+    }
+
+    .detail-copy .meta2 {
+        margin: 0 0 5px;
+        font-weight: 700;
+        font-size: 17px
+    }
+
+    .detail-copy .meta3 {
+        margin: 0 0 7px;
+        font-weight: 700;
+        font-size: 17px
+    }
+
+    .detail-copy .descr {
+        margin: 0 0 24px;
+        color: #64646e;
+        font-size: 16px
+    }
+
+    .detail-copy .equip {
+        margin: 0;
+        font-size: 16px
+    }
+
+.matrix-wrap {
+    padding: 0 14px;
+    background: #f5f6fa;
+    overflow-x: auto
+}
+
+.data {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    font-size: 15px
+}
+
+    .data th, .data td {
+        border: 1px solid #9b9b9b;
+        padding: 10px 8px
+    }
+
+    .data thead th, .data > tbody > tr > th {
+        background: #5b2c83;
+        color: #fff;
+        font-weight: 700;
+        text-align: left
+    }
+
+    .data > tbody > tr > th {
+        background: #fff;
+        color: #111;
+        text-align: center
+    }
+
+    .data td {
+        text-align: center
+    }
+
+    .data .available {
+        background: #c8edcd;
+        color: #1b5e20
+    }
+
+    .data .occupied {
+        background: #ffccd2;
+        color: #b71c1c
+    }
+
+    .data .available a {
+        color: #1b5e20;
+        display: block
+    }
+
+    .data tr:nth-child(even) {
+        background: transparent
+    }
+
+.reserve-box {
+    margin-top: 8px;
+    border-top: 1px solid #d0d0d0;
+    background: #f5f6fa
+}
+
+.reserve-title {
+    color: #5b2c83;
+    font-weight: 700;
+    padding: 7px 8px;
+    font-size: 17px
+}
+
+.reserve-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 28px;
+    padding: 5px 16px 8px;
+    flex-wrap: wrap
+}
+
+    .reserve-row .stack {
+        display: flex;
+        flex-direction: column;
+        gap: 4px
+    }
+
+    .reserve-row .selected-space {
+        width: 390px
+    }
+
+    .reserve-row .selected-date {
+        width: 165px
+    }
+
+    .reserve-row select {
+        width: 135px
+    }
+
+.reserve-bottom {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 4px 18px 12px;
+    flex-wrap: wrap
+}
+
+.tip {
+    color: #64646e;
+    margin-left: 4px
+}
+/* confirmation dialog */
+.confirm-window {
+    width: 520px;
+    min-height: 460px;
+    margin: 28px auto;
+    background: #f5f6fa;
+    border: 1px solid #aaa;
+    overflow: hidden;
+}
+
+.success-band {
+    height: 64px;
+    background: #e8f5e9;
+    color: #1b5e20;
+    padding: 15px 20px;
+    font-size: 22px;
+    font-weight: 700
+}
+
+.confirm-table {
+    width: 470px;
+    margin: 16px 24px 0;
+    border-collapse: collapse;
+    background: #fff
+}
+
+    .confirm-table td {
+        border: 1px solid #999;
+        padding: 5px 7px
+    }
+
+        .confirm-table td:first-child {
+            width: 150px;
+            font-weight: 700
+        }
+
+.confirm-notice {
+    display: block;
+    width: 470px;
+    min-height: 82px;
+    margin: 10px 24px 0 24px;
+    padding: 10px 12px;
+    background: #e8f5e9;
+    color: #2d2d37;
+    line-height: 1.5;
+    white-space: normal;
+    overflow: hidden;
+}
+
+.confirm-actions {
+    clear: both;
+    text-align: right;
+    padding: 14px 24px 20px 24px;
+}
+/* common desktop-like grids */
+.grid-page {
+    padding: 16px
+}
+
+.grid-shell {
+    background: #fff;
+    padding: 0
+}
+
+    .grid-shell .data th {
+        background: #5b2c83;
+        color: #fff
+    }
+
+.grid-toolbar {
+    height: 58px;
+    background: #fff;
+    padding: 10px 16px;
+    display: flex;
+    gap: 10px;
+    align-items: center
+}
+
+    .grid-toolbar .spacer {
+        flex: 1
+    }
+/* dialog forms */
+.dialog {
+    margin: 24px auto;
+    background: #f5f6fa;
+    border: 1px solid #aaa
+}
+
+.dialog-620 {
+    width: 620px
+}
+
+.dialog-540 {
+    width: 540px
+}
+
+.dialog-680 {
+    width: 680px
+}
+
+.dialog-header {
+    height: 56px;
+    background: #5b2c83;
+    color: #fff;
+    padding: 16px;
+    font-size: 17px;
+    font-weight: 700
+}
+
+.dialog-body {
+    padding: 28px 30px
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 16px
+}
+
+    .form-row label {
+        margin: 0
+    }
+
+    .form-row input, .form-row select, .form-row textarea {
+        width: 100%
+    }
+
+.form-actions {
+    padding-left: 160px;
+    display: flex;
+    gap: 10px;
+    margin-top: 20px
+}
+
+.checks {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap
+}
+
+.preview-img {
+    width: 180px;
+    height: 110px;
+    object-fit: contain;
+    background: #ede7f6;
+    border: 1px solid #ccc
+}
+/* admin tabs */
+.admin-tabs {
+    display: flex;
+    background: #fff;
+    padding: 8px 12px 0;
+    border-bottom: 1px solid #aaa
+}
+
+    .admin-tabs a {
+        padding: 9px 22px;
+        border: 1px solid #aaa;
+        border-bottom: none;
+        margin-right: 3px;
+        color: #2d2d37;
+        background: #f5f6fa
+    }
+
+        .admin-tabs a.active {
+            background: #fff;
+            font-weight: 700;
+            color: #5b2c83
+        }
+
+.admin-bottom {
+    height: 52px;
+    background: #fff;
+    padding: 8px 12px;
+    text-align: right
+}
+/* Utility */
+.hidden {
+    display: none
+}
+
+.muted {
+    color: #64646e
+}
+
+.small {
+    font-size: 13px
+}
+
+.status-active {
+    color: #1b5e20
+}
+
+.status-inactive {
+    color: #b71c1c
+}
+
+@media(max-width:1100px) {
+    body {
+        min-width: 760px
+    }
+
+    .spacecard {
+        width: 365px
+    }
+
+    .app-header
+    .user {
+        font-size: 12px
+    }
+
+    .detail-strip {
+        height: auto;
+        min-height: 250px
+    }
+
+    .detail-photo-box {
+        width: 320px
+    }
+
+    .avail-toolbar {
+        height: auto;
+        flex-wrap: wrap;
+        align-items: flex-end
+    }
+
+    .reserve-row {
+        gap: 15px
+    }
+}
