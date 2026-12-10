@@ -731,64 +731,57 @@ Para documentar visualmente el proyecto se recomienda incluir capturas de las si
 ## Inicio de Sesión
 
 ```markdown
-![Inicio de sesión](docs/capturas/login.png)
+<img width="618" height="569" alt="image" src="https://github.com/user-attachments/assets/3e52a7c9-cc37-4997-a4ee-a304f552fbcc" />
 ```
 
 ## Catálogo
 
 ```markdown
-![Catálogo](docs/capturas/catalogo.png)
+<img width="1446" height="743" alt="image" src="https://github.com/user-attachments/assets/da3f67b1-5974-4a27-98fd-da075f8b1627" />
 ```
 
 ## Disponibilidad
 
 ```markdown
-![Disponibilidad](docs/capturas/disponibilidad.png)
+<img width="1888" height="886" alt="image" src="https://github.com/user-attachments/assets/9d263d15-4b88-49f5-98fa-2c7e71a169ef" />
 ```
 
 ## Reserva Exitosa
 
 ```markdown
-![Reserva confirmada](docs/capturas/reserva-confirmada.png)
+<img width="671" height="604" alt="image" src="https://github.com/user-attachments/assets/1947b110-6cba-46ed-9522-98055038d02e" />
 ```
 
 ## Validación de Horario Ocupado
 
 ```markdown
-![Horario ocupado](docs/capturas/horario-ocupado.png)
+<img width="1133" height="358" alt="image" src="https://github.com/user-attachments/assets/07367113-7083-4c68-9745-88f78f8452e2" />
 ```
 
 ## Restricción por Rol
 
 ```markdown
-![Rol no autorizado](docs/capturas/rol-no-autorizado.png)
+<img width="1189" height="378" alt="image" src="https://github.com/user-attachments/assets/471cef35-7cf1-423e-9476-bdb5243fa2fb" />
 ```
 
 ## Límite Semanal
 
 ```markdown
-![Límite semanal](docs/capturas/limite-semanal.png)
+<img width="1136" height="380" alt="image" src="https://github.com/user-attachments/assets/7cd3f363-6733-4177-bc07-2fdf4d1f5a1e" />
+
 ```
 
 ## Administración de Usuarios
 
 ```markdown
-![Administración de usuarios](docs/capturas/admin-usuarios.png)
+<img width="1882" height="805" alt="image" src="https://github.com/user-attachments/assets/b00344b5-777c-42ce-b324-a1343591cc09" />
 ```
 
 ## Administración de Espacios
 
 ```markdown
-![Administración de espacios](docs/capturas/admin-espacios.png)
+<img width="1893" height="857" alt="image" src="https://github.com/user-attachments/assets/cfb41eeb-bdb4-4f62-9b5f-f24e3ac7bd34" />
 ```
-
-## Persistencia en SQL Server
-
-```markdown
-![SQL Server](docs/capturas/sql-server.png)
-```
-
-> Para utilizar estas referencias, crear la carpeta `docs/capturas` y guardar las imágenes con los nombres correspondientes.
 
 ---
 
@@ -977,7 +970,7 @@ La aplicación fue desarrollada procurando:
 
 ---
 
-# 30. Contexto Académico
+# 25. Contexto Académico
 
 **Universidad Tecnológica de Panamá**  
 **Facultad de Ingeniería de Sistemas Computacionales**  
